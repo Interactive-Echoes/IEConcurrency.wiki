@@ -28,7 +28,7 @@ IEConcurrency uses CMake as its build system. To get started, ensure you have CM
     ```
     This command creates a `./build` directory where all the CMake-generated files will be placed.
 
-2. **Build IEActions:**  
+2. **Build IEConcurrency:**  
     ```bat
     cmake --build ./build
     ```
@@ -54,7 +54,7 @@ To integrate the built IEConcurrency library into your application:
     ```
 
 2. **Update `CMakeLists.txt`:**  
-    In your application's `CMakeLists.txt`, include IEActions by adding:
+    In your application's `CMakeLists.txt`, include IEConcurrency by adding:
     ```cmake
     add_subdirectory(<path_to_IEConcurrency>)
     # Example: add_subdirectory(ThirdParty/IEConcurrency)
@@ -65,5 +65,5 @@ To integrate the built IEConcurrency library into your application:
     Make sure `IEConcurrency.dll` and `IEConcurrency.lib` are in the expected directories
 
 3. **Verify Integration:**  
-    Add IEActions directory to your includes.  
+    Add IEConcurrency directory to your includes.  
     Include the `IEConcurrency.h` file in your application and verify the integration.
