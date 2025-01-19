@@ -8,7 +8,7 @@
 
 # Welcome to the IEConcurrency Wiki!
 
-**IEConcurrency** is a concurrency library offering various tools and utilities for parallel programming.
+**IEConcurrency** is IE's high-performance concurrency library providing modern concurrent data structures and other primitives.
 
 ***
 
