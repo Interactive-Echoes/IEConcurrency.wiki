@@ -34,12 +34,12 @@ IEConcurrency uses CMake as its build system. To get started, ensure you have CM
     ```
     After building, you can find the library in the `./build/bin` directory named `IEConcurrency.dll`.
 
-4. **Run the Example:**  
-    Locate and double-click `IEConcurrencyExample.exe` in the `./build/bin/` or `./build/bin/<config>` directory or run 
+4. **Run the Demo:**  
+    Locate and double-click `IEConcurrencyDemo.exe` in the `./build/bin/` or `./build/bin/<config>` directory or run 
     ```bat
-    ./build/bin/IEConcurrencyExample.exe
-    :: ./build/bin/Debug/IEConcurrencyExample.exe
-    :: ./build/bin/Release/IEConcurrencyExample.exe
+    ./build/bin/IEConcurrencyDemo.exe
+    :: ./build/bin/Debug/IEConcurrencyDemo.exe
+    :: ./build/bin/Release/IEConcurrencyDemo.exe
     ``` 
 
 ## Integrating IEConcurrency
