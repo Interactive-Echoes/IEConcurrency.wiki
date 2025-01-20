@@ -58,11 +58,11 @@ To integrate the built IEConcurrency library into your application:
     ```cmake
     add_subdirectory(<path_to_IEConcurrency>)
     # Example: add_subdirectory(ThirdParty/IEConcurrency)
+    target_link_libraries(<your-target> PUBLIC IEConcurrency)
     ```
-    Alternatively, you can link against the DLL using other methods if preferred.
 
 3. **Build IEConcurrency:**  
-    Make sure `IEConcurrency.dll` and `IEConcurrency.lib` are in the expected directories
+    IEConcurrency is a header-only library that integrates directly into your project during the build process.
 
 3. **Verify Integration:**  
     Add IEConcurrency directory to your includes.  
