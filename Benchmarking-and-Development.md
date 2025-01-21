@@ -116,6 +116,11 @@ You can select which benchmark to use by enabling or disabling the following mac
 #define INTER_THREAD_LATENCY_BENCHMARK 1
 ```
 
+In addition, `IEConcurrency` uses templated benchmarks, and the element test type can be changed inside the `TEMPLATE_BENCHMARK` macro:
+```cpp
+BENCHMARK_TEMPLATE(BM_IESPSCQueue_Push, <type>)->ARGS_B2;
+```
+
 Rebuild and run the benchmarks.
 
 > [!NOTE]
