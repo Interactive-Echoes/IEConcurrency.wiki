@@ -6,7 +6,13 @@
   </picture>
 </div>
 
-## Benchmarking
+# Benchmarking
+
+<div align="center">
+  <picture>
+    <img src= "benchmark-demo.png">
+  </picture>
+</div>
 
 ### Getting Started
 
@@ -27,7 +33,6 @@ git submodule update --init --recursive
 ```
 
 Now you are ready to follow the same build guidelines outlined in the [Getting Started Section](https://github.com/Interactive-Echoes/IEConcurrency/wiki#getting-started).
-
 
 
 > [!IMPORTANT]
@@ -116,5 +121,26 @@ Rebuild and run the benchmarks.
 > [!NOTE]
 > All benchmark functions are defined in IEConcurrencyBenchmarkFunctions.h
 
+After running a benchmark executable you can expect something like this:
 
+<div align="center">
+  <picture>
+    <img src= "benchmark-demo.png">
+  </picture>
+</div>
 
+# Development
+
+Developing `IEConcurrency`, whether it's adding new containers, fixing issues, or implementing bug fixes and improvements, is primarily done within the `benchmark` branch. Once the changes have been properly tested and reviewed, they are eventually merged into the `main` branch.
+
+We encourage contributions from the community! If you plan to submit a pull request, please ensure the following:
+
+1. **Benchmark Function**: Each pull request **must** include a benchmark function, especially if it addresses a bug fix, performance improvement, or new feature. Benchmarking is crucial for verifying the impact of changes on performance and ensuring the stability of the codebase.
+
+2. **Testing and Validation**: Make sure to thoroughly test your changes, ideally using the existing benchmarks or running `IEConcurrencyDemo` to verify that your changes don’t inadvertently break anything.
+
+3. **Code Quality**: Follow the project’s coding style and document any relevant details about your changes. Clear comments and explanations will make it easier for other contributors and maintainers to understand your code.
+
+Before submitting your pull request, please review and follow the [IE Development Guidelines](https://github.com/Interactive-Echoes/.github/blob/master/DevelopmentGuidelines.md#development-guidelines). These guidelines ensure consistency and quality across contributions, helping the project maintain a high standard.
+
+Feel free to open issues for discussion or clarification on any part of the development process. Your contributions are highly valued!
