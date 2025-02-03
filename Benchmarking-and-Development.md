@@ -146,6 +146,6 @@ We encourage contributions from the community! If you plan to submit a pull requ
 
 3. **Code Quality**: Follow the project’s coding style and document any relevant details about your changes. Clear comments and explanations will make it easier for other contributors and maintainers to understand your code.
 
-Before submitting your pull request, please review and follow the [IE Development Guidelines](https://github.com/Interactive-Echoes/.github/blob/master/DevelopmentGuidelines.md#development-guidelines). These guidelines ensure consistency and quality across contributions, helping the project maintain a high standard.
+Before submitting your pull request, please review and follow the [IE Development Guidelines](https://github.com/Interactive-Echoes/IE/wiki/IE's-Development-Guidelines). These guidelines ensure consistency and quality across contributions, helping the project maintain a high standard.
 
 Feel free to open issues for discussion or clarification on any part of the development process. Your contributions are highly valued!
