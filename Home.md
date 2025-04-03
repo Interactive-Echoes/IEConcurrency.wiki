@@ -65,6 +65,6 @@ To integrate the built IEConcurrency library into your application:
 3. **Build IEConcurrency:**  
     IEConcurrency is a header-only library that integrates directly into your project during the build process.
 
-3. **Verify Integration:**  
+4. **Verify Integration:**  
     Add IEConcurrency directory to your includes.  
     Include the `IEConcurrency.h` file in your application and verify the integration.
