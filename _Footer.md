@@ -1,5 +1,5 @@
 #### IEConcurrency by Interactive Echoes  
-#### This work is licensed under [SPDX-License-Identifier: GPL-2.0-only](https://github.com/mozahzah/IECore/blob/master/LICENSE)  
+#### This work is licensed under [SPDX-License-Identifier: GPL-2.0-only](https://github.com/Interactive-Echoes/IEConcurrency/blob/master/LICENSE)  
 
 ***
 

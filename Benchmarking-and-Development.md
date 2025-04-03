@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/mozahzah/IECore/raw/master/Resources/IE-Brand-Kit/IE-Logo-Alt-NoBg.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/mozahzah/IECore/raw/master/Resources/IE-Brand-Kit/IE-Logo-NoBg.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/Interactive-Echoes/IECore/raw/master/Resources/IE-Brand-Kit/IE-Logo-Alt-NoBg.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Interactive-Echoes/IECore/raw/master/Resources/IE-Brand-Kit/IE-Logo-NoBg.png">
   <img alt="IELogo" width="128">
   </picture>
 </div>
@@ -19,26 +19,44 @@
 Benchmarking is performed using the `Google Microbenchmark` library against the `Boost` library. Any other third-party alternative implementations can be added via Git submodules into the `ThirdParty` directory.
 
 ```bat
-git submodule add <library-url> ThirdParty/<library>
+git submodule add <optional-library-url> ThirdParty/<library>
 ```
 
-To start benchmarking `IEConcurrency`, ensure you switch to the `benchmark` branch:
+To start benchmarking `IEConcurrency`, ensure you switch to the `master` branch:
 ```bat
-git checkout benchmark
+git checkout master
 ```
 
-The `benchmark` branch depends on submodules, so make sure to run:
+The `master` branch depends on submodules, so make sure to run:
 ```bat
 git submodule update --init --recursive
+git pull
 ```
 
-Now you are ready to follow the same build guidelines outlined in the [Getting Started Section](https://github.com/Interactive-Echoes/IEConcurrency/wiki#getting-started).
+1. **Generate Build Files:**  
+    ```bat
+    cmake -S . -B ./build -DCMAKE_BUILD_TYPE=Release
+    ```
+    This command creates a `./build` directory where all the CMake-generated files will be placed.
 
+2. **Build Benchmark executables:**  
+    ```bat
+    cmake --build ./build --config Release
+    ```
+    After building, you can find the library and other executable targets in the `./build/bin` directory.
+
+3. **Run the Demo:**  
+    Locate and double-click `IEConcurrencyDemo.exe` in the `./build/bin/` or `./build/bin/<config>` directory or run 
+    ```bat
+    ./build/bin/IEConcurrencyDemo.exe
+    :: ./build/bin/Debug/IEConcurrencyDemo.exe
+    :: ./build/bin/Release/IEConcurrencyDemo.exe
+    ``` 
 
 > [!IMPORTANT]
 > Ensure that you build the `Release` configuration:
 > ```bat
-> cmake -S. -B ./build -DCMAKE_BUILD_TYPE=Release
+> cmake -S . -B ./build -DCMAKE_BUILD_TYPE=Release
 > ```
 
 After building the targets, you can run the the executables.

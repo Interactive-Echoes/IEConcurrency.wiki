@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/mozahzah/IECore/raw/master/Resources/IE-Brand-Kit/IE-Logo-Alt-NoBg.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/mozahzah/IECore/raw/master/Resources/IE-Brand-Kit/IE-Logo-NoBg.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/Interactive-Echoes/IECore/raw/master/Resources/IE-Brand-Kit/IE-Logo-Alt-NoBg.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Interactive-Echoes/IECore/raw/master/Resources/IE-Brand-Kit/IE-Logo-NoBg.png">
   <img alt="IELogo" width="128">
   </picture>
 </div>
@@ -17,8 +17,9 @@
 Launch your preferred terminal and navigate to a empty working directory.  
 Clone IEConcurrency to the working directory. 
 ```bat   
-git clone https://github.com/mozahzah/IEConcurrency.git
+git clone -b release https://github.com/Interactive-Echoes/IEConcurrency.git
 cd IEConcurrency
+git checkout release
 ```
 IEConcurrency uses CMake as its build system. To get started, ensure you have CMake installed and follow these steps:
 
@@ -34,7 +35,7 @@ IEConcurrency uses CMake as its build system. To get started, ensure you have CM
     ```
     After building, you can find the library in the `./build/bin` directory named `IEConcurrency.dll`.
 
-4. **Run the Demo:**  
+3. **Run the Demo:**  
     Locate and double-click `IEConcurrencyDemo.exe` in the `./build/bin/` or `./build/bin/<config>` directory or run 
     ```bat
     ./build/bin/IEConcurrencyDemo.exe
@@ -49,7 +50,7 @@ To integrate the built IEConcurrency library into your application:
 1. **Include IEConcurrency in Your Project:**  
     Add the IEConcurrency directory to your application's project directory or if your application is using Git simply call:
     ```bat
-    git submodule add https://github.com/mozahzah/IEConcurrency.git ThirdParty/IEConcurrency
+    git submodule add -b release https://github.com/Interactive-Echoes/IEConcurrency.git ThirdParty/IEConcurrency
     git submodule init .
     ```
 
