@@ -25,13 +25,13 @@ IEConcurrency uses CMake as its build system. To get started, ensure you have CM
 
 1. **Generate Build Files:**  
     ```bat
-    cmake -S . -B ./build
+    cmake -S . -B ./build -DCMAKE_BUILD_TYPE=Release
     ```
     This command creates a `./build` directory where all the CMake-generated files will be placed.
 
 2. **Build IEConcurrency:**  
     ```bat
-    cmake --build ./build
+    cmake --build ./build --config=Release
     ```
     After building, you can find the library in the `./build/bin` directory named `IEConcurrency.dll`.
 
